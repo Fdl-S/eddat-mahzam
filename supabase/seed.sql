@@ -1,0 +1,2 @@
+-- Stage 1 intentionally seeds no user or marketplace data.
+-- pgTAP creates synthetic fixtures inside a rollback-only test transaction.
